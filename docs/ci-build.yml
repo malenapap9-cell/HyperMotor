@@ -1,0 +1,58 @@
+name: Build and Test HyperMotor (Windows x64)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup MSYS2 MinGW-w64 toolchain
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          update: false
+          install: >-
+            mingw-w64-x86_64-gcc
+            mingw-w64-x86_64-cmake
+            mingw-w64-x86_64-make
+
+      - name: Configure and Build (Release)
+        run: |
+          $env:PATH = "C:\msys64\mingw64\bin;$env:PATH"
+          cmake -S . -B build -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release
+          cmake --build build -j 4
+
+      - name: Run Automated Test Suite
+        run: |
+          .\build\hypermotor_tests.exe
+
+      - name: Run GUI Smoke Test & CLI Benchmark
+        run: |
+          .\build\HyperMotor.exe --smoke-test
+          .\build\hypermotor_cli.exe --benchmark
+
+      - name: Package Release Artifact
+        run: |
+          New-Item -ItemType Directory -Force -Path dist\HyperMotor-win64 | Out-Null
+          Copy-Item build\HyperMotor.exe dist\HyperMotor-win64\
+          Copy-Item build\hypermotor_cli.exe dist\HyperMotor-win64\
+          Copy-Item -Recurse examples dist\HyperMotor-win64\
+          Copy-Item -Recurse samples dist\HyperMotor-win64\
+          Copy-Item README.md, LICENSE dist\HyperMotor-win64\
+          Compress-Archive -Path dist\HyperMotor-win64\* -DestinationPath dist\HyperMotor-win64.zip -Force
+
+      - name: Upload Build Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HyperMotor-win64
+          path: dist/HyperMotor-win64.zip

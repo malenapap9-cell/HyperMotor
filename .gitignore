@@ -1,0 +1,14 @@
+build/
+dist/
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+.vs/
+out/
+CMakeUserPresets.json

@@ -1,0 +1,91 @@
+{
+  "format": "hypermotor-v1",
+  "name": "BT-Star-L1100",
+  "propellant": {
+    "name": "Blue Thunder",
+    "density": 1690.0,
+    "tempSensitivitySigmaP": 0.0020,
+    "refTempK": 293.15,
+    "tabs": [
+      {
+        "minPressure": 344738.0,
+        "maxPressure": 10342135.9,
+        "a": 4.45e-5,
+        "n": 0.37,
+        "k": 1.22,
+        "t": 3100.0,
+        "m": 23.8
+      }
+    ]
+  },
+  "nozzle": {
+    "throat": 0.021,
+    "exit": 0.060,
+    "efficiency": 0.97,
+    "divAngle": 15.0,
+    "convAngle": 45.0,
+    "throatLength": 0.007,
+    "convEntranceRatio": 3.0,
+    "slagCoeff": 0.0,
+    "erosionCoeff": 0.0,
+    "contourType": "Conical",
+    "bellLengthPercent": 80.0
+  },
+  "grains": [
+    {
+      "type": "Star",
+      "diameter": 0.088,
+      "length": 0.145,
+      "inhibitedEnds": "Neither",
+      "coreDiameter": 0.028,
+      "numPoints": 6,
+      "pointLength": 0.028,
+      "pointWidth": 0.014
+    },
+    {
+      "type": "Star",
+      "diameter": 0.088,
+      "length": 0.145,
+      "inhibitedEnds": "Neither",
+      "coreDiameter": 0.028,
+      "numPoints": 6,
+      "pointLength": 0.028,
+      "pointWidth": 0.014
+    },
+    {
+      "type": "Star",
+      "diameter": 0.088,
+      "length": 0.145,
+      "inhibitedEnds": "Neither",
+      "coreDiameter": 0.028,
+      "numPoints": 6,
+      "pointLength": 0.028,
+      "pointWidth": 0.014
+    }
+  ],
+  "config": {
+    "maxPressure": 8273709.0,
+    "maxMassFlux": 1406.0,
+    "maxMachNumber": 0.70,
+    "minPortThroat": 2.0,
+    "flowSeparationWarnPercent": 0.05,
+    "sepPressureRatio": 0.40,
+    "burnoutWebThres": 2.54e-5,
+    "burnoutThrustThres": 0.1,
+    "timestep": 0.01,
+    "ambPressure": 101325.0,
+    "grainTempK": 293.15,
+    "mapDim": 512,
+    "enableTransientSolver": false,
+    "enableErosiveBurning": false,
+    "erosiveAlpha": 0.0,
+    "erosiveBeta": 53.0,
+    "casingWallThicknessM": 0.003,
+    "casingYieldStrengthPa": 276000000.0,
+    "enableFlightSim": true,
+    "rocketDryMassKg": 10.5,
+    "rocketDiameterM": 0.102,
+    "rocketCd": 0.46,
+    "railLengthM": 2.5
+  }
+}

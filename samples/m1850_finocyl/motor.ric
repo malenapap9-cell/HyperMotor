@@ -1,0 +1,86 @@
+version: 0.6.0
+type: Motor
+data:
+  name: WL-Finocyl-M1850
+  nozzle:
+    throat: 0.025
+    exit: 0.072
+    efficiency: 0.98
+    divAngle: 15
+    convAngle: 45
+    throatLength: 0.008
+    slagCoeff: 0
+    erosionCoeff: 0
+  propellant:
+    name: White Lightning
+    density: 1715
+    tabs:
+    - minPressure: 344738
+      maxPressure: 10342135.9
+      a: 3.12e-05
+      n: 0.36
+      k: 1.21
+      t: 2950
+      m: 24.5
+  grains:
+  - type: Finocyl
+    properties:
+      diameter: 0.098
+      length: 0.14
+      inhibitedEnds: Neither
+      coreDiameter: 0.036
+      numFins: 6
+      finWidth: 0.008
+      finLength: 0.015
+      invertedFins: false
+  - type: Finocyl
+    properties:
+      diameter: 0.098
+      length: 0.14
+      inhibitedEnds: Neither
+      coreDiameter: 0.036
+      numFins: 6
+      finWidth: 0.008
+      finLength: 0.015
+      invertedFins: false
+  - type: Finocyl
+    properties:
+      diameter: 0.098
+      length: 0.14
+      inhibitedEnds: Neither
+      coreDiameter: 0.036
+      numFins: 6
+      finWidth: 0.008
+      finLength: 0.015
+      invertedFins: false
+  - type: Finocyl
+    properties:
+      diameter: 0.098
+      length: 0.14
+      inhibitedEnds: Neither
+      coreDiameter: 0.036
+      numFins: 6
+      finWidth: 0.008
+      finLength: 0.015
+      invertedFins: false
+  - type: Finocyl
+    properties:
+      diameter: 0.098
+      length: 0.14
+      inhibitedEnds: Neither
+      coreDiameter: 0.036
+      numFins: 6
+      finWidth: 0.008
+      finLength: 0.015
+      invertedFins: false
+  config:
+    maxPressure: 10342135.9
+    maxMassFlux: 1406
+    maxMachNumber: 0.7
+    minPortThroat: 2
+    flowSeparationWarnPercent: 0.05
+    burnoutWebThres: 2.54e-05
+    burnoutThrustThres: 0.1
+    timestep: 0.01
+    ambPressure: 101325
+    mapDim: 512

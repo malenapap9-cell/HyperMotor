@@ -1,0 +1,54 @@
+version: 0.6.0
+type: Motor
+data:
+  name: KNSU-BATES-K500
+  nozzle:
+    throat: 0.0161565851653
+    exit: 0.0525378366387
+    efficiency: 0.96
+    divAngle: 15
+    convAngle: 45
+    throatLength: 0.00565480480784
+    slagCoeff: 0
+    erosionCoeff: 0
+  propellant:
+    name: KNSU (65/35 KNO3-Sucrose)
+    density: 1889
+    tabs:
+    - minPressure: 100000
+      maxPressure: 10342135.9
+      a: 8.26e-05
+      n: 0.319
+      k: 1.133
+      t: 1720
+      m: 41.98
+  grains:
+  - type: BATES
+    properties:
+      diameter: 0.064
+      length: 0.10903824997
+      inhibitedEnds: Neither
+      coreDiameter: 0.0230774981483
+  - type: BATES
+    properties:
+      diameter: 0.064
+      length: 0.10903824997
+      inhibitedEnds: Neither
+      coreDiameter: 0.0230774981483
+  - type: BATES
+    properties:
+      diameter: 0.064
+      length: 0.10903824997
+      inhibitedEnds: Neither
+      coreDiameter: 0.0230774981483
+  config:
+    maxPressure: 6894757
+    maxMassFlux: 1406
+    maxMachNumber: 0.7
+    minPortThroat: 2
+    flowSeparationWarnPercent: 0.05
+    burnoutWebThres: 2.54e-05
+    burnoutThrustThres: 0.1
+    timestep: 0.01
+    ambPressure: 101325
+    mapDim: 512

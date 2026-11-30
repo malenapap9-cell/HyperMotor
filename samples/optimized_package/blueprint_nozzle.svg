@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" width="100%" height="100%" style="background:#0A1523;">
+<defs>
+  <pattern id="gridSmall" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#12243A" stroke-width="0.7"/>
+  </pattern>
+  <pattern id="gridMajor" width="100" height="100" patternUnits="userSpaceOnUse">
+    <rect width="100" height="100" fill="url(#gridSmall)"/>
+    <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#1A3554" stroke-width="1.2"/>
+  </pattern>
+  <pattern id="casingHatch" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#5E88B0" stroke-width="1.4"/>
+  </pattern>
+  <pattern id="propHatch" width="10" height="10" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+    <rect width="10" height="10" fill="#2A1D12"/>
+    <line x1="0" y1="0" x2="0" y2="10" stroke="#D97724" stroke-width="1.5" stroke-opacity="0.65"/>
+  </pattern>
+  <pattern id="nozzleHatch" width="7" height="7" patternTransform="rotate(30)" patternUnits="userSpaceOnUse">
+    <rect width="7" height="7" fill="#1B2836"/>
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#64B5F6" stroke-width="1.3" stroke-opacity="0.55"/>
+  </pattern>
+  <marker id="arrowEnd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#FFD54F"/>
+  </marker>
+  <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#4FC3F7"/>
+  </marker>
+</defs>
+<rect width="1400" height="860" fill="#0A1523"/>
+<rect x="20" y="20" width="1360" height="820" fill="url(#gridMajor)" stroke="#4FC3F7" stroke-width="2"/>
+<rect x="28" y="28" width="1344" height="804" fill="none" stroke="#2C587C" stroke-width="1"/>
+<text x="140" y="15" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">1</text>
+<text x="140" y="854" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">1</text>
+<text x="364" y="15" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">2</text>
+<text x="364" y="854" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">2</text>
+<text x="588" y="15" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">3</text>
+<text x="588" y="854" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">3</text>
+<text x="812" y="15" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">4</text>
+<text x="812" y="854" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">4</text>
+<text x="1036" y="15" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">5</text>
+<text x="1036" y="854" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">5</text>
+<text x="1260" y="15" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">6</text>
+<text x="1260" y="854" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">6</text>
+<text x="11" y="132.5" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">A</text>
+<text x="1389" y="132.5" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">A</text>
+<text x="11" y="333.5" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">B</text>
+<text x="1389" y="333.5" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">B</text>
+<text x="11" y="534.5" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">C</text>
+<text x="1389" y="534.5" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">C</text>
+<text x="11" y="735.5" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">D</text>
+<text x="1389" y="735.5" fill="#6FA8DC" font-family="Consolas,monospace" font-size="11" text-anchor="middle">D</text>
+<rect x="36" y="36" width="540" height="34" fill="#0E2034" stroke="#3874A8" stroke-width="1"/>
+<text x="48" y="58" fill="#E0F2FE" font-family="Consolas,monospace" font-size="15" font-weight="bold">HYPERMOTOR // NOZZLE ENGINEERING BLUEPRINT &amp; CNC TABLE</text>
+<text x="564" y="58" fill="#81D4FA" font-family="Consolas,monospace" font-size="11" text-anchor="end">DWG NO: HM-NOZ-002</text>
+<polygon points="228.264,235.184 231.991,238.91 235.717,242.637 239.444,246.364 243.171,250.09 246.897,253.817 250.624,257.544 254.351,261.27 258.077,264.997 261.804,268.724 265.531,272.45 269.257,276.177 272.984,279.904 276.711,283.63 280.437,287.357 284.164,291.084 287.891,294.81 291.617,298.537 295.344,302.264 299.07,305.99 302.797,309.717 306.524,313.443 310.25,315.061 313.977,315.061 317.704,315.061 321.43,315.061 325.157,315.061 328.884,315.061 332.61,315.061 336.337,314.997 340.064,313.999 343.79,313 347.517,312.002 351.244,311.003 354.97,310.005 358.697,309.006 362.424,308.008 366.15,307.009 369.877,306.01 373.604,305.012 377.33,304.013 381.057,303.015 384.784,302.016 388.51,301.018 392.237,300.019 395.964,299.021 399.69,298.022 403.417,297.023 407.143,296.025 410.87,295.026 414.597,294.028 418.323,293.029 422.05,292.031 425.777,291.032 429.503,290.034 433.23,289.035 436.957,288.036 440.683,287.038 444.41,286.039 448.137,285.041 451.863,284.042 455.59,283.044 459.317,282.045 463.043,281.047 466.77,280.048 470.497,279.049 474.223,278.051 477.95,277.052 481.677,276.054 485.403,275.055 489.13,274.057 492.857,273.058 496.583,272.06 500.31,271.061 504.036,270.062 507.763,269.064 511.49,268.065 515.216,267.067 518.943,266.068 522.67,265.07 526.396,264.071 530.123,263.073 533.85,262.074 537.576,261.075 541.303,260.077 545.03,259.078 548.756,258.08 552.483,257.081 556.21,256.083 559.936,255.084 563.663,254.086 567.39,253.087 571.116,252.088 574.843,251.09 578.57,250.091 582.296,249.093 586.023,248.094 589.75,247.096 593.476,246.097 597.203,245.099 600.93,244.1 604.656,243.101 608.383,242.103 612.109,241.104 615.836,240.106 619.563,239.107 623.289,238.109 627.016,237.11 630.743,236.112 634.469,235.113 638.196,234.115 641.923,233.116 645.649,232.117 649.376,231.119 653.103,230.12 656.829,229.122 660.556,228.123 664.283,227.125 668.009,226.126 671.736,225.128 671.736,175.688 228.264,165.8" fill="url(#nozzleHatch)" stroke="#80CBC4" stroke-width="1.6"/>
+<polygon points="228.264,474.816 231.991,471.09 235.717,467.363 239.444,463.636 243.171,459.91 246.897,456.183 250.624,452.456 254.351,448.73 258.077,445.003 261.804,441.276 265.531,437.55 269.257,433.823 272.984,430.096 276.711,426.37 280.437,422.643 284.164,418.916 287.891,415.19 291.617,411.463 295.344,407.736 299.07,404.01 302.797,400.283 306.524,396.557 310.25,394.939 313.977,394.939 317.704,394.939 321.43,394.939 325.157,394.939 328.884,394.939 332.61,394.939 336.337,395.003 340.064,396.001 343.79,397 347.517,397.998 351.244,398.997 354.97,399.995 358.697,400.994 362.424,401.992 366.15,402.991 369.877,403.99 373.604,404.988 377.33,405.987 381.057,406.985 384.784,407.984 388.51,408.982 392.237,409.981 395.964,410.979 399.69,411.978 403.417,412.977 407.143,413.975 410.87,414.974 414.597,415.972 418.323,416.971 422.05,417.969 425.777,418.968 429.503,419.966 433.23,420.965 436.957,421.964 440.683,422.962 444.41,423.961 448.137,424.959 451.863,425.958 455.59,426.956 459.317,427.955 463.043,428.953 466.77,429.952 470.497,430.951 474.223,431.949 477.95,432.948 481.677,433.946 485.403,434.945 489.13,435.943 492.857,436.942 496.583,437.94 500.31,438.939 504.036,439.938 507.763,440.936 511.49,441.935 515.216,442.933 518.943,443.932 522.67,444.93 526.396,445.929 530.123,446.927 533.85,447.926 537.576,448.925 541.303,449.923 545.03,450.922 548.756,451.92 552.483,452.919 556.21,453.917 559.936,454.916 563.663,455.914 567.39,456.913 571.116,457.912 574.843,458.91 578.57,459.909 582.296,460.907 586.023,461.906 589.75,462.904 593.476,463.903 597.203,464.901 600.93,465.9 604.656,466.899 608.383,467.897 612.109,468.896 615.836,469.894 619.563,470.893 623.289,471.891 627.016,472.89 630.743,473.888 634.469,474.887 638.196,475.885 641.923,476.884 645.649,477.883 649.376,478.881 653.103,479.88 656.829,480.878 660.556,481.877 664.283,482.875 668.009,483.874 671.736,484.872 671.736,534.312 228.264,544.2" fill="url(#nozzleHatch)" stroke="#80CBC4" stroke-width="1.6"/>
+<line x1="203.264" y1="355" x2="706.736" y2="355" stroke="#4FC3F7" stroke-width="1.0" stroke-dasharray="14 4 3 4"/>
+<line x1="310.25" y1="147.8" x2="310.25" y2="562.2" stroke="#FFAB40" stroke-width="1.0" stroke-dasharray="5 4"/>
+<text x="310.25" y="141.8" fill="#FFAB40" font-family="Consolas,monospace" font-size="10" text-anchor="middle">THROAT M=1.00</text>
+<circle cx="228.264" cy="235.184" r="3" fill="#4FC3F7"/>
+<line x1="228.264" y1="235.184" x2="228.264" y2="207.184" stroke="#4FC3F7" stroke-width="0.9"/>
+<text x="228.264" y="203.184" fill="#E0F2FE" font-family="Consolas,monospace" font-size="9.5" text-anchor="middle">A/At=9.00 M=0.07</text>
+<circle cx="269.257" cy="433.823" r="3" fill="#4FC3F7"/>
+<line x1="269.257" y1="433.823" x2="269.257" y2="465.823" stroke="#4FC3F7" stroke-width="0.9"/>
+<text x="269.257" y="476.823" fill="#E0F2FE" font-family="Consolas,monospace" font-size="9.5" text-anchor="middle">A/At=3.90 M=0.16</text>
+<circle cx="310.25" cy="315.061" r="3" fill="#4FC3F7"/>
+<line x1="310.25" y1="315.061" x2="310.25" y2="287.061" stroke="#4FC3F7" stroke-width="0.9"/>
+<text x="310.25" y="283.061" fill="#E0F2FE" font-family="Consolas,monospace" font-size="9.5" text-anchor="middle">A/At=1.00 M=1.00</text>
+<circle cx="429.503" cy="419.966" r="3" fill="#4FC3F7"/>
+<line x1="429.503" y1="419.966" x2="429.503" y2="451.966" stroke="#4FC3F7" stroke-width="0.9"/>
+<text x="429.503" y="462.966" fill="#E0F2FE" font-family="Consolas,monospace" font-size="9.5" text-anchor="middle">A/At=2.65 M=2.23</text>
+<circle cx="548.756" cy="258.08" r="3" fill="#4FC3F7"/>
+<line x1="548.756" y1="258.08" x2="548.756" y2="230.08" stroke="#4FC3F7" stroke-width="0.9"/>
+<text x="548.756" y="226.08" fill="#E0F2FE" font-family="Consolas,monospace" font-size="9.5" text-anchor="middle">A/At=5.89 M=2.77</text>
+<circle cx="671.736" cy="484.872" r="3" fill="#4FC3F7"/>
+<line x1="671.736" y1="484.872" x2="671.736" y2="516.872" stroke="#4FC3F7" stroke-width="0.9"/>
+<text x="671.736" y="527.872" fill="#E0F2FE" font-family="Consolas,monospace" font-size="9.5" text-anchor="middle">A/At=10.57 M=3.13</text>
+<line x1="228.264" y1="544.2" x2="228.264" y2="608" stroke="#B0BEC5" stroke-width="0.9" stroke-opacity="0.8"/>
+<line x1="671.736" y1="544.2" x2="671.736" y2="608" stroke="#B0BEC5" stroke-width="0.9" stroke-opacity="0.8"/>
+<line x1="228.264" y1="602" x2="671.736" y2="602" stroke="#FFD54F" stroke-width="1.3" marker-start="url(#arrowEnd)" marker-end="url(#arrowEnd)"/>
+<rect x="369" y="606" width="162" height="14" fill="#0A1523" fill-opacity="0.85"/>
+<text x="450" y="617" fill="#FFD54F" font-family="Consolas,monospace" font-size="11" text-anchor="middle">NOZZLE LENGTH: 89.7 mm</text>
+<line x1="228.264" y1="235.184" x2="198.264" y2="235.184" stroke="#B0BEC5" stroke-width="0.9" stroke-opacity="0.8"/>
+<line x1="228.264" y1="474.816" x2="198.264" y2="474.816" stroke="#B0BEC5" stroke-width="0.9" stroke-opacity="0.8"/>
+<line x1="204.264" y1="235.184" x2="204.264" y2="474.816" stroke="#FFD54F" stroke-width="1.3" marker-start="url(#arrowEnd)" marker-end="url(#arrowEnd)"/>
+<text x="196.264" y="359" fill="#FFD54F" font-family="Consolas,monospace" font-size="11" text-anchor="end">Din 48.5 mm</text>
+<line x1="671.736" y1="225.128" x2="701.736" y2="225.128" stroke="#B0BEC5" stroke-width="0.9" stroke-opacity="0.8"/>
+<line x1="671.736" y1="484.872" x2="701.736" y2="484.872" stroke="#B0BEC5" stroke-width="0.9" stroke-opacity="0.8"/>
+<line x1="695.736" y1="225.128" x2="695.736" y2="484.872" stroke="#FFD54F" stroke-width="1.3" marker-start="url(#arrowEnd)" marker-end="url(#arrowEnd)"/>
+<text x="703.736" y="359" fill="#FFD54F" font-family="Consolas,monospace" font-size="11" text-anchor="start">De 52.5 mm</text>
+<line x1="310.25" y1="315.061" x2="332.25" y2="315.061" stroke="#B0BEC5" stroke-width="0.9" stroke-opacity="0.8"/>
+<line x1="310.25" y1="394.939" x2="332.25" y2="394.939" stroke="#B0BEC5" stroke-width="0.9" stroke-opacity="0.8"/>
+<line x1="326.25" y1="315.061" x2="326.25" y2="394.939" stroke="#FFD54F" stroke-width="1.3" marker-start="url(#arrowEnd)" marker-end="url(#arrowEnd)"/>
+<text x="334.25" y="359" fill="#FFD54F" font-family="Consolas,monospace" font-size="11" text-anchor="start">Dt 16.2 mm</text>
+<text x="70" y="635" fill="#FFD54F" font-family="Consolas,monospace" font-size="12">CONVERGENT HALF-ANGLE: 45.0 deg   |   THROAT LAND: 5.7 mm   |   EXPANSION RATIO (Ae/At): 10.57</text>
+<text x="70" y="658" fill="#80CBC4" font-family="Consolas,monospace" font-size="12">CONTOUR: CONICAL (15.0 deg half-angle)   |   EFFICIENCY: 96.0%</text>
+<rect x="865" y="80" width="499" height="576" fill="#0D1B2A" stroke="#4FC3F7" stroke-width="1.4"/>
+<rect x="865" y="80" width="499" height="28" fill="#15304B"/>
+<text x="877" y="99" fill="#E0F2FE" font-family="Consolas,monospace" font-size="12" font-weight="bold">CNC MACHINING COORDINATE TABLE (mm)</text>
+<text x="875" y="128" fill="#64B5F6" font-family="Consolas,monospace" font-size="11" font-weight="bold">STN</text>
+<text x="923" y="128" fill="#64B5F6" font-family="Consolas,monospace" font-size="11" font-weight="bold">X</text>
+<text x="1015" y="128" fill="#64B5F6" font-family="Consolas,monospace" font-size="11" font-weight="bold">RADIUS</text>
+<text x="1107" y="128" fill="#64B5F6" font-family="Consolas,monospace" font-size="11" font-weight="bold">DIA</text>
+<text x="1199" y="128" fill="#64B5F6" font-family="Consolas,monospace" font-size="11" font-weight="bold">A/At</text>
+<text x="1287" y="128" fill="#64B5F6" font-family="Consolas,monospace" font-size="11" font-weight="bold">MACH</text>
+<line x1="865" y1="134" x2="1364" y2="134" stroke="#3874A8" stroke-width="1"/>
+<text x="875" y="152" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1</text>
+<text x="923" y="152" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">0.00</text>
+<text x="1015" y="152" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">24.23</text>
+<text x="1107" y="152" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">48.47</text>
+<text x="1199" y="152" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">9.00</text>
+<text x="1287" y="152" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">0.07</text>
+<rect x="867" y="162" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="176" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2</text>
+<text x="923" y="176" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">4.52</text>
+<text x="1015" y="176" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">19.71</text>
+<text x="1107" y="176" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">39.42</text>
+<text x="1199" y="176" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">5.95</text>
+<text x="1287" y="176" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">0.10</text>
+<text x="875" y="200" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">3</text>
+<text x="923" y="200" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">9.05</text>
+<text x="1015" y="200" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">15.19</text>
+<text x="1107" y="200" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">30.38</text>
+<text x="1199" y="200" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">3.54</text>
+<text x="1287" y="200" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">0.17</text>
+<rect x="867" y="210" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="224" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">4</text>
+<text x="923" y="224" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">13.57</text>
+<text x="1015" y="224" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">10.67</text>
+<text x="1107" y="224" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">21.33</text>
+<text x="1199" y="224" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1.74</text>
+<text x="1287" y="224" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">0.37</text>
+<text x="875" y="248" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">5</text>
+<text x="923" y="248" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">18.84</text>
+<text x="1015" y="248" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">8.08</text>
+<text x="1107" y="248" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">16.16</text>
+<text x="1199" y="248" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1.00</text>
+<text x="1287" y="248" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1.00</text>
+<rect x="867" y="258" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="272" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">6</text>
+<text x="923" y="272" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">23.37</text>
+<text x="1015" y="272" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">8.50</text>
+<text x="1107" y="272" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">16.99</text>
+<text x="1199" y="272" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1.11</text>
+<text x="1287" y="272" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1.35</text>
+<text x="875" y="296" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">7</text>
+<text x="923" y="296" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">27.89</text>
+<text x="1015" y="296" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">9.71</text>
+<text x="1107" y="296" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">19.41</text>
+<text x="1199" y="296" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1.44</text>
+<text x="1287" y="296" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1.70</text>
+<rect x="867" y="306" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="320" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">8</text>
+<text x="923" y="320" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">32.41</text>
+<text x="1015" y="320" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">10.92</text>
+<text x="1107" y="320" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">21.84</text>
+<text x="1199" y="320" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1.83</text>
+<text x="1287" y="320" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">1.93</text>
+<text x="875" y="344" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">9</text>
+<text x="923" y="344" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">37.69</text>
+<text x="1015" y="344" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">12.33</text>
+<text x="1107" y="344" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">24.67</text>
+<text x="1199" y="344" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.33</text>
+<text x="1287" y="344" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.13</text>
+<rect x="867" y="354" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="368" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">10</text>
+<text x="923" y="368" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">42.21</text>
+<text x="1015" y="368" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">13.54</text>
+<text x="1107" y="368" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">27.09</text>
+<text x="1199" y="368" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.81</text>
+<text x="1287" y="368" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.28</text>
+<text x="875" y="392" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">11</text>
+<text x="923" y="392" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">46.73</text>
+<text x="1015" y="392" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">14.76</text>
+<text x="1107" y="392" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">29.51</text>
+<text x="1199" y="392" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">3.34</text>
+<text x="1287" y="392" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.40</text>
+<rect x="867" y="402" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="416" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">12</text>
+<text x="923" y="416" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">51.26</text>
+<text x="1015" y="416" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">15.97</text>
+<text x="1107" y="416" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">31.94</text>
+<text x="1199" y="416" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">3.91</text>
+<text x="1287" y="416" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.51</text>
+<text x="875" y="440" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">13</text>
+<text x="923" y="440" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">56.53</text>
+<text x="1015" y="440" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">17.38</text>
+<text x="1107" y="440" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">34.76</text>
+<text x="1199" y="440" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">4.63</text>
+<text x="1287" y="440" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.62</text>
+<rect x="867" y="450" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="464" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">14</text>
+<text x="923" y="464" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">61.06</text>
+<text x="1015" y="464" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">18.59</text>
+<text x="1107" y="464" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">37.19</text>
+<text x="1199" y="464" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">5.30</text>
+<text x="1287" y="464" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.70</text>
+<text x="875" y="488" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">15</text>
+<text x="923" y="488" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">65.58</text>
+<text x="1015" y="488" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">19.81</text>
+<text x="1107" y="488" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">39.61</text>
+<text x="1199" y="488" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">6.01</text>
+<text x="1287" y="488" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.78</text>
+<rect x="867" y="498" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="512" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">16</text>
+<text x="923" y="512" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">70.10</text>
+<text x="1015" y="512" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">21.02</text>
+<text x="1107" y="512" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">42.04</text>
+<text x="1199" y="512" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">6.77</text>
+<text x="1287" y="512" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.86</text>
+<text x="875" y="536" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">17</text>
+<text x="923" y="536" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">75.38</text>
+<text x="1015" y="536" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">22.43</text>
+<text x="1107" y="536" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">44.86</text>
+<text x="1199" y="536" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">7.71</text>
+<text x="1287" y="536" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">2.94</text>
+<rect x="867" y="546" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="560" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">18</text>
+<text x="923" y="560" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">79.90</text>
+<text x="1015" y="560" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">23.64</text>
+<text x="1107" y="560" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">47.29</text>
+<text x="1199" y="560" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">8.57</text>
+<text x="1287" y="560" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">3.00</text>
+<text x="875" y="584" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">19</text>
+<text x="923" y="584" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">84.42</text>
+<text x="1015" y="584" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">24.86</text>
+<text x="1107" y="584" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">49.71</text>
+<text x="1199" y="584" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">9.47</text>
+<text x="1287" y="584" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">3.06</text>
+<rect x="867" y="594" width="495" height="22" fill="#102438" fill-opacity="0.6"/>
+<text x="875" y="608" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">20</text>
+<text x="923" y="608" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">89.70</text>
+<text x="1015" y="608" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">26.27</text>
+<text x="1107" y="608" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">52.54</text>
+<text x="1199" y="608" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">10.57</text>
+<text x="1287" y="608" fill="#CFD8DC" font-family="Consolas,monospace" font-size="10.5">3.13</text>
+<rect x="36" y="678" width="1328" height="138" fill="#0D1B2A" stroke="#4FC3F7" stroke-width="1.4"/>
+<text x="52" y="704" fill="#FFFFFF" font-family="Consolas,monospace" font-size="14" font-weight="bold">NOZZLE PERFORMANCE &amp; LOSS FACTORS — KNSU-BATES-K500</text>
+<text x="52" y="732" fill="#CFD8DC" font-family="Consolas,monospace" font-size="12">Divergence Loss Factor: 0.9830   |   Throat Loss Factor: 0.9783   |   Skin Loss Factor: 0.9900</text>
+<text x="52" y="758" fill="#CFD8DC" font-family="Consolas,monospace" font-size="12">Chamber Pressure (ref): 4.25 MPa   |   Exit Mach: 3.13   |   Avg Cf: 1.388   |   c*: 918.9 m/s</text>
+<text x="52" y="784" fill="#90CAF9" font-family="Consolas,monospace" font-size="11">Slag Coeff: 0.000   |   Erosion Coeff: 0.000000   |   Flow Separation Fraction: 0.0%</text>
+</svg>
