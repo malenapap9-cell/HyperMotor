@@ -171,6 +171,9 @@ int runSmokeTest() {
     if (grainImg.pixels.empty() || machImg.pixels.empty()) {
         return 2;
     }
+    if (!hypermotor::gui::StudioApp::runHeadlessUiSelfTest()) {
+        return 3;
+    }
     return 0;
 }
 

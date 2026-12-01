@@ -44,6 +44,7 @@ public:
     void runSimulationSync();
 
     static void applyAerospaceTheme();
+    static bool runHeadlessUiSelfTest();
 
 private:
     ID3D11Device* device_ = nullptr;

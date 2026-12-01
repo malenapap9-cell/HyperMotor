@@ -15,6 +15,7 @@
 #include <commdlg.h>
 #include <shlobj.h>
 
+#include <imgui_internal.h>
 #include <imgui_stdlib.h>
 #include <implot.h>
 
@@ -919,7 +920,8 @@ void StudioApp::renderTabDesigner() {
     refreshGrainPreviewTexture();
 
     if (ImGui::BeginTable("##Designer3Col", 3,
-                          ImGuiTableFlags_Resizable | ImGuiTableFlags_BordersInnerV,
+                          ImGuiTableFlags_Resizable | ImGuiTableFlags_BordersInnerV |
+                              ImGuiTableFlags_SizingStretchProp,
                           ImVec2(0, -1))) {
         ImGui::TableSetupColumn("Grain Stack & Geometry", ImGuiTableColumnFlags_WidthStretch, 0.34f);
         ImGui::TableSetupColumn("Nozzle & Solver Config", ImGuiTableColumnFlags_WidthStretch, 0.32f);
@@ -1256,15 +1258,18 @@ void StudioApp::renderPropellantColumn() {
     }
 
     if (ImGui::BeginTable("##PropTabs", 7,
-                          ImGuiTableFlags_Borders | ImGuiTableFlags_RowBg | ImGuiTableFlags_ScrollX,
+                          ImGuiTableFlags_Borders | ImGuiTableFlags_RowBg |
+                              ImGuiTableFlags_ScrollX | ImGuiTableFlags_SizingFixedFit,
                           ImVec2(0, 145))) {
-        ImGui::TableSetupColumn(units_ == UnitSystem::SI ? "Pmin(MPa)" : "Pmin(psi)");
-        ImGui::TableSetupColumn(units_ == UnitSystem::SI ? "Pmax(MPa)" : "Pmax(psi)");
-        ImGui::TableSetupColumn("a (SI)");
-        ImGui::TableSetupColumn("n");
-        ImGui::TableSetupColumn("k");
-        ImGui::TableSetupColumn("T (K)");
-        ImGui::TableSetupColumn("M");
+        ImGui::TableSetupColumn(units_ == UnitSystem::SI ? "Pmin(MPa)" : "Pmin(psi)",
+                                ImGuiTableColumnFlags_WidthFixed, 82.0f);
+        ImGui::TableSetupColumn(units_ == UnitSystem::SI ? "Pmax(MPa)" : "Pmax(psi)",
+                                ImGuiTableColumnFlags_WidthFixed, 82.0f);
+        ImGui::TableSetupColumn("a (SI)", ImGuiTableColumnFlags_WidthFixed, 82.0f);
+        ImGui::TableSetupColumn("n", ImGuiTableColumnFlags_WidthFixed, 68.0f);
+        ImGui::TableSetupColumn("k", ImGuiTableColumnFlags_WidthFixed, 68.0f);
+        ImGui::TableSetupColumn("T (K)", ImGuiTableColumnFlags_WidthFixed, 76.0f);
+        ImGui::TableSetupColumn("M", ImGuiTableColumnFlags_WidthFixed, 68.0f);
         ImGui::TableHeadersRow();
 
         for (int i = 0; i < static_cast<int>(prop.tabs.size()); ++i) {
@@ -1948,7 +1953,7 @@ void StudioApp::startOptimizerAsync() {
 }
 
 void StudioApp::renderSubTabOptimizer() {
-    if (ImGui::BeginTable("##OptSplit", 2, ImGuiTableFlags_Resizable, ImVec2(0, -1))) {
+    if (ImGui::BeginTable("##OptSplit", 2, ImGuiTableFlags_Resizable | ImGuiTableFlags_SizingStretchProp, ImVec2(0, -1))) {
         ImGui::TableSetupColumn("Settings", ImGuiTableColumnFlags_WidthStretch, 0.38f);
         ImGui::TableSetupColumn("Results", ImGuiTableColumnFlags_WidthStretch, 0.62f);
         ImGui::TableNextRow();
@@ -2117,18 +2122,18 @@ void StudioApp::renderSubTabOptimizer() {
                 ImGui::SeparatorText("Top-15 Pareto Solutions");
                 ImGuiTableFlags tf = ImGuiTableFlags_Sortable | ImGuiTableFlags_RowBg |
                                      ImGuiTableFlags_Borders | ImGuiTableFlags_ScrollY |
-                                     ImGuiTableFlags_ScrollX;
+                                     ImGuiTableFlags_ScrollX | ImGuiTableFlags_SizingFixedFit;
                 if (ImGui::BeginTable("##ParetoTable", 10, tf, ImVec2(0, -1))) {
-                    ImGui::TableSetupColumn("#", ImGuiTableColumnFlags_WidthFixed, 28);
-                    ImGui::TableSetupColumn("Propellant", ImGuiTableColumnFlags_WidthFixed, 150);
-                    ImGui::TableSetupColumn("Grain", ImGuiTableColumnFlags_WidthFixed, 85);
-                    ImGui::TableSetupColumn("Class", ImGuiTableColumnFlags_WidthFixed, 65);
-                    ImGui::TableSetupColumn("Impulse (Ns)", ImGuiTableColumnFlags_DefaultSort);
-                    ImGui::TableSetupColumn("Burn (s)");
-                    ImGui::TableSetupColumn(units_ == UnitSystem::SI ? "Max P (MPa)" : "Max P (psi)");
-                    ImGui::TableSetupColumn("Isp (s)");
-                    ImGui::TableSetupColumn("Feasible");
-                    ImGui::TableSetupColumn("Actions", ImGuiTableColumnFlags_NoSort, 175);
+                    ImGui::TableSetupColumn("#", ImGuiTableColumnFlags_WidthFixed, 30.0f);
+                    ImGui::TableSetupColumn("Propellant", ImGuiTableColumnFlags_WidthFixed, 155.0f);
+                    ImGui::TableSetupColumn("Grain", ImGuiTableColumnFlags_WidthFixed, 90.0f);
+                    ImGui::TableSetupColumn("Class", ImGuiTableColumnFlags_WidthFixed, 70.0f);
+                    ImGui::TableSetupColumn("Impulse (Ns)", ImGuiTableColumnFlags_DefaultSort | ImGuiTableColumnFlags_WidthFixed, 95.0f);
+                    ImGui::TableSetupColumn("Burn (s)", ImGuiTableColumnFlags_WidthFixed, 72.0f);
+                    ImGui::TableSetupColumn(units_ == UnitSystem::SI ? "Max P (MPa)" : "Max P (psi)", ImGuiTableColumnFlags_WidthFixed, 90.0f);
+                    ImGui::TableSetupColumn("Isp (s)", ImGuiTableColumnFlags_WidthFixed, 68.0f);
+                    ImGui::TableSetupColumn("Feasible", ImGuiTableColumnFlags_WidthFixed, 70.0f);
+                    ImGui::TableSetupColumn("Actions", ImGuiTableColumnFlags_NoSort | ImGuiTableColumnFlags_WidthFixed, 175.0f);
                     ImGui::TableHeadersRow();
 
                     std::vector<int> order(reportCopy.topCandidates.size());
@@ -2276,7 +2281,7 @@ void StudioApp::renderSubTabSweep2D() {
     };
 
     if (ImGui::BeginChild("##SweepTopBar", ImVec2(0, 128), ImGuiChildFlags_Borders)) {
-        if (ImGui::BeginTable("##SweepCfgTbl", 3)) {
+        if (ImGui::BeginTable("##SweepCfgTbl", 3, ImGuiTableFlags_SizingStretchSame)) {
             ImGui::TableNextRow();
             ImGui::TableSetColumnIndex(0);
             axisCombo("X Axis", sweepAxisX_);
@@ -2432,7 +2437,7 @@ void StudioApp::startMonteCarloAsync() {
 
 void StudioApp::renderSubTabMonteCarlo() {
     if (ImGui::BeginChild("##McCfgBar", ImVec2(0, 128), ImGuiChildFlags_Borders)) {
-        if (ImGui::BeginTable("##McCfgTbl", 3)) {
+        if (ImGui::BeginTable("##McCfgTbl", 3, ImGuiTableFlags_SizingStretchSame)) {
             ImGui::TableNextRow();
             ImGui::TableSetColumnIndex(0);
             ImGui::InputDouble("Burn Rate 'a' Rel Std", &mcTol_.burnRateCoeffRelStd, 0.005, 0.01, "%.3f");
@@ -2561,6 +2566,108 @@ void StudioApp::renderSubTabMonteCarlo() {
 
         ImGui::EndTable();
     }
+}
+
+bool StudioApp::runHeadlessUiSelfTest() {
+    ImGuiContext* prevImGui = ImGui::GetCurrentContext();
+    ImPlotContext* prevImPlot = ImPlot::GetCurrentContext();
+
+    ImGuiContext* ctx = ImGui::CreateContext();
+    ImPlotContext* pctx = ImPlot::CreateContext();
+    ImGui::SetCurrentContext(ctx);
+    ImPlot::SetCurrentContext(pctx);
+
+    ImGuiIO& io = ImGui::GetIO();
+    io.IniFilename = nullptr;
+    io.DisplaySize = ImVec2(1600.0f, 960.0f);
+    io.DeltaTime = 1.0f / 60.0f;
+    unsigned char* texPixels = nullptr;
+    int texW = 0, texH = 0;
+    io.Fonts->GetTexDataAsRGBA32(&texPixels, &texW, &texH);
+    io.Fonts->SetTexID((ImTextureID)(intptr_t)1);
+
+    int totalErrors = 0;
+    {
+        StudioApp app;
+        app.applyPreset(0);
+
+        // Populate Optimizer Report (exercises ##ParetoTable + convergence plot)
+        app.optReport_.convergenceBestCost = {120.0, 45.0, 12.0, 2.5};
+        app.optReport_.totalSimulations = 40;
+        app.optReport_.elapsedMs = 15.0;
+        app.optReport_.simsPerSecond = 2666.0;
+        for (int i = 0; i < 2; ++i) {
+            CandidateSolution c;
+            c.motor = app.motor_;
+            c.result = app.sim_;
+            c.feasible = (i == 0);
+            c.objectiveCost = 0.5 + i;
+            c.totalScore = c.objectiveCost;
+            c.rationale = "Headless UI check candidate";
+            app.optReport_.topCandidates.push_back(std::move(c));
+        }
+        app.hasOptReport_ = true;
+
+        // Populate 2D Sweep Report (exercises ##SweepCfgTbl + ##SweepPlots)
+        app.sweepResult_.axisX = app.sweepAxisX_;
+        app.sweepResult_.axisX.steps = 2;
+        app.sweepResult_.axisY = app.sweepAxisY_;
+        app.sweepResult_.axisY.steps = 2;
+        app.sweepResult_.xValues = {0.020, 0.028};
+        app.sweepResult_.yValues = {0.025, 0.035};
+        app.sweepResult_.totalImpulse = {1000.0, 1100.0, 1200.0, 1300.0};
+        app.sweepResult_.maxPressureMPa = {3.5, 4.0, 4.5, 5.0};
+        app.sweepResult_.burnTime = {1.5, 1.6, 1.7, 1.8};
+        app.sweepResult_.specificImpulse = {130.0, 132.0, 134.0, 136.0};
+        app.sweepResult_.portToThroat = {2.5, 2.6, 2.7, 2.8};
+        app.sweepResult_.feasibleMask = {1, 1, 0, 1};
+        app.hasSweepResult_ = true;
+
+        // Populate Monte Carlo Report (exercises ##McCfgTbl + ##McKpis + ##McPlots)
+        app.mcReport_.numTrials = 10;
+        app.mcReport_.overpressureCount = 0;
+        app.mcReport_.overpressureProb = 0.0;
+        app.mcReport_.machExceedProb = 0.0;
+        app.mcReport_.impulses = {1000.0, 1010.0, 995.0, 1005.0};
+        app.mcReport_.maxPressuresMPa = {4.1, 4.2, 4.0, 4.15};
+        app.mcReport_.envTime = {0.0, 0.5, 1.0};
+        app.mcReport_.pressureP5 = {1e5, 3.8e6, 1e5};
+        app.mcReport_.pressureP50 = {1e5, 4.1e6, 1e5};
+        app.mcReport_.pressureP95 = {1e5, 4.4e6, 1e5};
+        app.mcReport_.thrustP5 = {0.0, 900.0, 0.0};
+        app.mcReport_.thrustP50 = {0.0, 1000.0, 0.0};
+        app.mcReport_.thrustP95 = {0.0, 1100.0, 0.0};
+        app.hasMcReport_ = true;
+
+        auto runFrameStep = [&](auto&& drawFn) {
+            ImGui::NewFrame();
+            ImGui::SetNextWindowPos(ImVec2(0, 0));
+            ImGui::SetNextWindowSize(io.DisplaySize);
+            ImGui::Begin("##SelfTestRoot", nullptr,
+                         ImGuiWindowFlags_MenuBar | ImGuiWindowFlags_NoDecoration);
+            drawFn();
+            ImGui::End();
+            totalErrors += GImGui->ErrorCountCurrentFrame;
+            ImGui::EndFrame();
+        };
+
+        runFrameStep([&]() {
+            app.renderMenuBar();
+            app.renderToolbarAndKpiBar();
+            app.renderTabDesigner();
+        });
+        runFrameStep([&]() { app.renderTabCharts(); });
+        runFrameStep([&]() { app.renderTabBlueprintsAndAnimator(1.0f / 60.0f); });
+        runFrameStep([&]() { app.renderSubTabOptimizer(); });
+        runFrameStep([&]() { app.renderSubTabSweep2D(); });
+        runFrameStep([&]() { app.renderSubTabMonteCarlo(); });
+    }
+
+    ImPlot::DestroyContext(pctx);
+    ImGui::DestroyContext(ctx);
+    ImGui::SetCurrentContext(prevImGui);
+    ImPlot::SetCurrentContext(prevImPlot);
+    return totalErrors == 0;
 }
 
 } // namespace hypermotor::gui
